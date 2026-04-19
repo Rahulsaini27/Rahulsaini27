@@ -190,19 +190,6 @@ I'm passionate about crafting **secure, scalable, and user-centric** application
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Rahul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rahulsaini27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rahulsaini27&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Rahulsaini27&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 <div align="center">
 
